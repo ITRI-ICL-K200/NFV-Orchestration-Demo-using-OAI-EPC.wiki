@@ -1,4 +1,3 @@
-# How to install OpenStack by All-in-One
 [OS]
 > ubuntu 14.04
 
