@@ -9,22 +9,24 @@
 ## install OpenBatonb
 * install Open Baton:<br/> sh <(curl -s http://get.openbaton.org/bootstrap) release
 * install step:
- * 1. Choose NFVO version 5.1.1 for ubuntu 16.04
- * 2. Set RabbitMQ broker IP, which should be connected to VIM
- * 3. Set RabbitMQ broker PORT: 15672
- * 4. Set password for "admin"
- * 5. According to your needs, enable/unable MySQL
- * 7. Enable HTTPS
- * 8. Choose OpenStack VIM Driver Plugin version 5.1.1
- * 9. Choose VNFM Generic version 5.1.1
- * 10. According to your needs, enable/unable Fault Management System
- * 11. According to your needs, enable/unable Auto Scaling Engine
- * 12. According to your needs, enable/unable Network Slicing Engine
- * 13. sudo init 6 #reboot
- * ignore following message:<br/> This is nc from the netcat-openbsd package. An alternative nc is available in the netcat-traditional package.
- * local of the configure file: /etc/openbaton/openbaton-nfvo.properties
+1. Choose NFVO version 5.1.1 for ubuntu 16.04
+2. Set RabbitMQ broker IP, which should be connected to VIM
+3. Set RabbitMQ broker PORT: 15672
+4. Set password for "admin"
+5. According to your needs, enable/unable MySQL
+7. Enable HTTPS
+8. Choose OpenStack VIM Driver Plugin version 5.1.1
+9. Choose VNFM Generic version 5.1.1
+10. According to your needs, enable/unable Fault Management System
+11. According to your needs, enable/unable Auto Scaling Engine
+12. According to your needs, enable/unable Network Slicing Engine
+13. ignore following message:<br/>
+This is nc from the netcat-openbsd package. An alternative nc is available in the netcat-traditional package.
+14. sudo init 6 #reboot<br/>
+
 
 ## parameter of the configure file
+* local of the configure file: /etc/openbaton/openbaton-nfvo.properties
 * nfvo.rabbit.brokerIp: RabbitMQ broker IP
 * nfvo.rabbit.management.port: RabbitMQ broker PORT
 * nfvo.delete.all-status: you can remove vm on any status(True/False)
