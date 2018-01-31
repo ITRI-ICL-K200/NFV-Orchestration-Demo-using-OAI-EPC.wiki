@@ -1,6 +1,6 @@
 # Hss
 * We setup following IMSI and value k in our [oai_db.sql](https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/blob/master/OpenBaton/scripts/oai_db.sql)<br/>
-If you use then same value, than you don't need to Config your Hss.<br/>
+If you use then same values, than you don't need to Config your Hss.<br/>
 　　　IMSI　　　　　　　　　　　　　　　　value k<br/> 	
 001010123456701　　　　0x000102030405060708090a0b0c0d0e0f<br/> 	
 001010123456702　　　　0x000102030405060708090a0b0c0d0e0f<br/> 	
