@@ -25,9 +25,9 @@
 [Modify OpenStack config]
 > su stack<br/>
 > vi /home/devstack/local.conf<br/>
-> > HOST_IP=對外的IP(能連到INTERNET的IP，EX:10.101.136.44)<br/>
-> > FLOATING_RANGE=欲要分配給VM的IP網段(EX:"10.101.136.0/24")<br/>
-> > Q_FLOATING_ALLOCATION_POOL=改成欲要分配給VM的IP區間(EX:start=10.101.136.120,end=10.101.136.134)<br/>
+> > HOST_IP=External IP(EX:10.101.136.44)<br/>
+> > FLOATING_RANGE=the subnet for VM (EX:"10.101.136.0/24")<br/>
+> > Q_FLOATING_ALLOCATION_POOL=the IP range for VM(EX:start=10.101.136.120,end=10.101.136.134)<br/>
 > > PUBLIC_NETWORK_GATEWAY=the gateway of the HOST_IP(EX:"10.101.136.254")<br/>
 > > PUBLIC_INTERFACE=the interface of the HOST_IP<br/>
 
@@ -41,8 +41,8 @@
 > > 4.2 remove .__version__ from DEFAULT_USER_AGENT = "openstacksdk/%s" % openstack.__version__<br/>
 > > 4.3 ./unstack.sh<br/>
 > 5. ./stack.sh<br/>
-> 6 cd /opt/stack/noVNC<br/>
-> 7 git checkout v0.6.0<br/>
+> 6. cd /opt/stack/noVNC<br/>
+> 7. git checkout v0.6.0<br/>
 > *Now your OpenStack is already started<br/> 
 
 [Start Openstack]
