@@ -43,6 +43,12 @@
 10. cd /opt/stack/noVNC<br/>
 11. git checkout v0.6.0<br/>
 
+[Delete ipv6 subnet on public network]
+> Login Openstack dashboard<br/>
+> Go to Network -> Networks<br/>
+> delete ipv6-public-subnet<br/>
+
+
 [Config public network of Openstack]
 > Login Openstack dashboard<br/>
 > Go to Network -> Networks<br/>
