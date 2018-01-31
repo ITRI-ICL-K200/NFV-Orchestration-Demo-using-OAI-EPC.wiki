@@ -1,0 +1,59 @@
+# How to install OpenStack by All-in-One
+[OS]
+> ubuntu 14.04
+
+[Download files]
+> devstack.tgz: https://drive.google.com/open?id=1MZZJuhdvUPH7ZN1xvqR9wASKfFSkJ990
+
+> stack.tgz: https://drive.google.com/open?id=1YzkrgkZDQFEo8-1sdwIO9gyFDipc-O5G
+
+[Install git]
+> sudo apt-get install git
+
+[Add user: stack]
+> unzip devstack.tgz to /home/<br/>
+> cd /home/devstack/tools/<br/>
+> sudo ./create-stack-user.sh<br/>
+> sudo vi /etc/sudoers<br/>
+> > \# User privilege specification<br/>
+> > root ALL=(ALL:ALL) ALL<br/>
+> > stack ALL=(ALL:ALL) ALL<br/>
+> sudo su<br/>
+> chown –R stack:stack /home/devstack<br/>
+> chown –R stack:stack /opt/stack<br/>
+
+[Modify OpenStack config]
+> su stack<br/>
+> vi /home/devstack/local.conf<br/>
+> > HOST_IP=對外的IP(能連到INTERNET的IP，EX:10.101.136.44)<br/>
+> > FLOATING_RANGE=欲要分配給VM的IP網段(EX:"10.101.136.0/24")<br/>
+> > Q_FLOATING_ALLOCATION_POOL=改成欲要分配給VM的IP區間(EX:start=10.101.136.120,end=10.101.136.134)<br/>
+> > PUBLIC_NETWORK_GATEWAY=the gateway of the HOST_IP(EX:"10.101.136.254")<br/>
+> > PUBLIC_INTERFACE=the interface of the HOST_IP<br/>
+
+[Install OpenStack]
+> su stack<br/>
+> 1. unzip stack.tgz to /opt/<br/>
+> 2. cd /home/devstack<br/>
+> 3. ./stack.sh <br/>
+> 4. get ERROR: openstack.__version__ attribute not found <br/>
+> > 4.1 vim /usr/local/lib/python2.7/dist-packages/openstack/session.py<br/>
+> > 4.2 remove .__version__ from DEFAULT_USER_AGENT = "openstacksdk/%s" % openstack.__version__<br/>
+> > 4.3 ./unstack.sh<br/>
+> 5. ./stack.sh<br/>
+> 6 cd /opt/stack/noVNC<br/>
+> 7 git checkout v0.6.0<br/>
+> *Now your OpenStack is already started<br/> 
+
+[Start Openstack]
+> su stack<br/>
+> ./stack.sh<br/>
+
+[Delete OpenStack]
+> cd /home/devstack<br/>
+> ./unstack.sh<br/>
+
+[get OpenStack tokens]
+~~~
+curl -d '{"auth":{"passwordCredentials":{"username": "__YOUR_USER_NAME__", "password": "__YOUR_PASSWORD__"},"tenantName": "__YUOR_TENANT_NAME__"}}' -H "Content-Type: application/json" http://__YOUR_OPENSTACK_IP_ADRESS__:5000/v2.0/tokens
+~~~
