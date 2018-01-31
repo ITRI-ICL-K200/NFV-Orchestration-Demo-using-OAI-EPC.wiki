@@ -21,7 +21,7 @@
  * 11. According to your needs, enable/unable Auto Scaling Engine
  * 12. According to your needs, enable/unable Network Slicing Engine
  * 13. sudo init 6 #reboot
- * ignore fallowing message: This is nc from the netcat-openbsd package. An alternative nc is available in the netcat-traditional package.
+ * ignore following message: This is nc from the netcat-openbsd package. An alternative nc is available in the netcat-traditional package.
  * local of the configure file: /etc/openbaton/openbaton-nfvo.properties
 
 ## parameter of the configure file
@@ -47,6 +47,6 @@ stop : sudo openbaton-vnfm-generic stop
  ~~~
 
 ## Login OpenBaton GUI
-* Put "OpenBaton IP:8080" on browser
+* Typing http://url-to-nfvo:8080 or https://url-to-nfvo:8443 into your browser is the following login form
 
 
