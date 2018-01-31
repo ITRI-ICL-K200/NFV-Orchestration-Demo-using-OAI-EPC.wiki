@@ -28,7 +28,7 @@ EX: openstack image create --disk-format qcow2 --container-format bare --public 
   }
 }
  ~~~
- > Login dashboard and go to Manage PoPs -> PoP Instances and click on Register a new PoP and select the Vim Instance's json file.<br />
+> Login dashboard and go to Manage PoPs -> PoP Instances and click on Register a new PoP and select the Vim Instance's json file.<br />
  put above json code on Plain text input (JSON formatted)
  
 2. Create network(on OpenStack ):
@@ -38,7 +38,7 @@ Or use our script files to create Hss and S11:<br/>
 [createOaiNetwork.sh](https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/blob/master/OpenBaton/createOaiNetwork.sh)
 
 3. Config your Network Services Descriptor (on Open Baton ): <br/> You can use the following jason code by changing the values to your needs.<br/> If your OpenStack has S11 and Hss networks, then you dont have to change any values.<br/>
-URL: https://github.com/OaiTestBase/NFV-Orchestration-Demo-using-OAI-EPC/blob/master/OpenBaton/OAI.txt
+[OpenBaton NSD](https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/blob/master/OpenBaton/oai_nsd_sample.txt)<br/>
  > Login dashboard and go to Catalogue -> NS Descriptors and click on On Board NSD -> Upload JSON.<br/>
  put your jason on Insert Your Json field
 
