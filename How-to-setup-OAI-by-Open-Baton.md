@@ -1,5 +1,3 @@
-# How to build OpenAirInterface(OAI) by Open Baton
-
 ## Upload OAI image on VIM
 1. Download image: https://drive.google.com/open?id=16GBiVH4Zz1fHhmUCMdXgWkWitc0H4wnx
 2. Upload the image on VIM <br/> Example(openstack): <br/>
