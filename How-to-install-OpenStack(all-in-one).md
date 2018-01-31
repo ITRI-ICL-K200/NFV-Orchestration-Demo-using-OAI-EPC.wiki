@@ -43,6 +43,14 @@
 10. cd /opt/stack/noVNC<br/>
 11. git checkout v0.6.0<br/>
 
+[Config public network of Openstack]
+> Login Openstack dashboard
+> Go to Network -> Networks
+> Click on "public"
+> Click on Edit Subnet of public-subnet
+> Click on Subnet Details
+> Enable DHCP
+> Type 8.8.8.8 on DNS Name Servers
 
 [Start Openstack]
 > su stack<br/>
