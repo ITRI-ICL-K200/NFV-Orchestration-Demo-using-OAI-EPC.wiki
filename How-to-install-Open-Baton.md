@@ -1,5 +1,3 @@
-# How to install OpenBaton
-
 ## OS
 * ubuntu 16.04
 
