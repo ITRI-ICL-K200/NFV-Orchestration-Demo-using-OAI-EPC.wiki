@@ -31,18 +31,18 @@
 > > PUBLIC_INTERFACE=the interface of the HOST_IP<br/>
 
 [Install OpenStack]
-> su stack<br/>
-> 1. unzip stack.tgz to /opt/<br/>
-> 2. cd /home/devstack<br/>
-> 3. ./stack.sh <br/>
-> 4. get ERROR: openstack.__version__ attribute not found <br/>
-> > 4.1 vim /usr/local/lib/python2.7/dist-packages/openstack/session.py<br/>
-> > 4.2 remove .__version__ from DEFAULT_USER_AGENT = "openstacksdk/%s" % openstack.__version__<br/>
-> > 4.3 ./unstack.sh<br/>
-> 5. ./stack.sh<br/>
-> 6. cd /opt/stack/noVNC<br/>
-> 7. git checkout v0.6.0<br/>
-> *Now your OpenStack is already started<br/> 
+1. su stack<br/>
+2. unzip stack.tgz to /opt/<br/>
+3. cd /home/devstack<br/>
+4. ./stack.sh <br/>
+5. get ERROR: openstack.__version__ attribute not found <br/>
+6. vim /usr/local/lib/python2.7/dist-packages/openstack/session.py<br/>
+7. remove .__version__ from DEFAULT_USER_AGENT = "openstacksdk/%s" % openstack.__version__<br/>
+8. ./unstack.sh<br/>
+9. ./stack.sh<br/>
+10. cd /opt/stack/noVNC<br/>
+11. git checkout v0.6.0<br/>
+
 
 [Start Openstack]
 > su stack<br/>
