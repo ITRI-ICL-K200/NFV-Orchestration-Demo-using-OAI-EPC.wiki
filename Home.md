@@ -1,6 +1,7 @@
 # OAI (OpenAirInterface) Installation
 [[OAI EPC Installation]]<br/>
 [[OAI eNB Installation]]<br/>
+[[Quick start OAI eNB]]<br/>
 
 # OpenStack (in a box) Installation
 [[How to install OpenStack(all-in-one)]]<br/>
