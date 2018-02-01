@@ -14,7 +14,7 @@
 5. According to your needs, enable/unable MySQL
 7. Enable HTTPS
 8. Choose OpenStack VIM Driver Plugin version "5.1.1"
-9. Choose VNFM Generic version "latest"
+9. Choose VNFM Generic version "5.1.2"
 10. According to your needs, enable/unable Fault Management System
 11. According to your needs, enable/unable Auto Scaling Engine
 12. According to your needs, enable/unable Network Slicing Engine
