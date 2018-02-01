@@ -1,4 +1,4 @@
-## How to configure mme:
+## How to configure and run OAI MME:
 1. Change host name to nano:
 ~~~
 ORGHNAME=`cat /etc/hostname`
