@@ -1,1 +1,2 @@
 1.使用Clonezilla USB開機前先到BIOS設定開機順序，因BIOS同時偵測到USB硬碟與source 硬碟，default是source硬碟為第一優先，因此須調整USB硬碟為第一優先，此時USB硬碟才會出現在Boot Device Priority
+"pic 1":NFV-Orchestration-Demo-using-OAI-EPC/OpenBaton/clonezilla-guide-pics/1.png
