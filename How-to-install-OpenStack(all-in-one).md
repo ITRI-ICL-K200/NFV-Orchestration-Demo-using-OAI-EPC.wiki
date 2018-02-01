@@ -48,15 +48,19 @@
 9. `./stack.sh`<br/>
 
 ## Delete ipv6 subnet on public network
+* Type http://url-to-openstack into your browser and login with your account "admin" and its password.<br/>
 * Login Openstack dashboard.<br/>
 * Go to Network -> Networks.<br/>
 * delete ipv6-public-subnet.<br/>
 
 ## Manage Security Group Rules: default
+* Type http://url-to-openstack into your browser and login with your account "admin" and its password.<br/>
+* Login Openstack dashboard.<br/>
 * Go to Compute -> Access & Security
 * Click on Add Rules to add ICMP, SSH, All TCP rules.(Ingress and Engress)
 
 ## Configure public network of Openstack
+* Type http://url-to-openstack into your browser and login with your account "admin" and its password.<br/>
 * Login Openstack dashboard.<br/>
 * Go to Network -> Networks.<br/>
 * Click on "public".<br/>
@@ -64,20 +68,20 @@
 * Click on Subnet Details.<br/>
 * Enable DHCP.<br/>
 * Type 8.8.8.8 on DNS Name Servers.<br/>
-
-## Start Openstack
+## Others
+### Start Openstack
 * `sudo su`<br/>
 * `su stack`<br/>
 * `cd /home/devstack`<br/>
 * `./stack.sh`<br/>
 
-## Delete OpenStack
+### Delete OpenStack
 * `sudo su`<br/>
 * `su stack`<br/>
 * `cd /home/devstack`<br/>
 * `./unstack.sh`<br/>
 
-## Get OpenStack tokens
+### Get OpenStack tokens
 ~~~
 curl -d '{"auth":{"passwordCredentials":{"username": "__YOUR_USER_NAME__", "password": "__YOUR_PASSWORD__"},"tenantName": "__YUOR_TENANT_NAME__"}}' -H "Content-Type: application/json" http://__YOUR_OPENSTACK_IP_ADRESS__:5000/v2.0/tokens
 ~~~
