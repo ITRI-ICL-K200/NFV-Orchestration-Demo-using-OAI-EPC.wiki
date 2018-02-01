@@ -1,4 +1,5 @@
-1. Where to download OAI EPC?
-2. How to configure OAI MME?
-3. How to configure OAI SP-GW?
+1. Download OAI EPC<br/>
+[OAI_image](https://drive.google.com/open?id=16GBiVH4Zz1fHhmUCMdXgWkWitc0H4wnx)
+2. [[How to config OAI MME]]
+3. [[How to config OAI SP-GW]]
 4. [[How to config Hss]]
