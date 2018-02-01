@@ -1,5 +1,5 @@
 ## OS
-* Ubuntu 16.04 (Recommended requirement: 2 CPUs, 2 GB of RAM, 10 GB of disk space.)
+* Ubuntu 16.04 (Recommended requirement: 2 CPUs, 2 GB of RAM, 10 GB of disk space).
 
 ## Requirements
 * `sudo apt-get install curl`
