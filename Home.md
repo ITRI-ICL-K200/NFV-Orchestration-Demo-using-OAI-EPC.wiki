@@ -1,6 +1,5 @@
 # OAI (OpenAirInterface) Installation
 [[OAI EPC Installation]]<br/>
-[[How to config Hss]]<br/>
 [[OAI eNB Installation]]<br/>
 
 # OpenStack (in a box) Installation
