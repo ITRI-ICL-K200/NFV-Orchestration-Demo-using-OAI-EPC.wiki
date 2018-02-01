@@ -22,7 +22,7 @@
 * `chown –R stack:stack /home/devstack`<br/>
 * `chown –R stack:stack /opt/stack`<br/>
 
-[Modify OpenStack config]
+## Modify OpenStack config
 * `sudo su`<br/>
 * `su stack`<br/>
 * We assume the HOST_IP is **10.101.136.44** which is on eth0. The floating range (subnet) for eth0 is **10.101.136.0/24**. The IP range for VMs is from **10.101.136.120** to **10.101.136.134**. The gateway of eth0 is **10.101.136.254**. (Change any value according to your network setting.)<br/>
@@ -33,7 +33,7 @@
   > PUBLIC_NETWORK_GATEWAY=10.101.136.254<br/>
   > PUBLIC_INTERFACE=eth0<br/>
 
-[Install OpenStack]
+## Install OpenStack
 1. `sudo su`<br/>
 2. `su stack`<br/>
 3. unzip stack.tgz to /opt/ (Assume you are in the folder which contains stack.tgz) <br/>
@@ -47,13 +47,13 @@
 8. `./unstack.sh`<br/>
 9. `./stack.sh`<br/>
 
-[Delete ipv6 subnet on public network]
+## Delete ipv6 subnet on public network
 * Login Openstack dashboard<br/>
 * Go to Network -> Networks<br/>
 * delete ipv6-public-subnet<br/>
 
 
-[Config public network of Openstack]
+## Config public network of Openstack
 * Login Openstack dashboard<br/>
 * Go to Network -> Networks<br/>
 * Click on "public"<br/>
@@ -62,19 +62,19 @@
 * Enable DHCP<br/>
 * Type 8.8.8.8 on DNS Name Servers<br/>
 
-[Start Openstack]
+## Start Openstack
 * `sudo su`<br/>
 * `su stack`<br/>
 * `cd /home/devstack`<br/>
 * `./stack.sh`<br/>
 
-[Delete OpenStack]
+## Delete OpenStack
 * `sudo su`<br/>
 * `su stack`<br/>
 * `cd /home/devstack`<br/>
 * `./unstack.sh`<br/>
 
-[get OpenStack tokens]
+## get OpenStack tokens
 ~~~
 curl -d '{"auth":{"passwordCredentials":{"username": "__YOUR_USER_NAME__", "password": "__YOUR_PASSWORD__"},"tenantName": "__YUOR_TENANT_NAME__"}}' -H "Content-Type: application/json" http://__YOUR_OPENSTACK_IP_ADRESS__:5000/v2.0/tokens
 ~~~
