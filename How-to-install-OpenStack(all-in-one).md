@@ -1,5 +1,5 @@
 ## OS
-* Ubuntu 14.04 (Recommended requirement: 8 CPUs, 32 GB RAM, 512 GB Disk)
+* Ubuntu 14.04 (Recommended requirement: 8 CPUs, 32 GB of RAM, 512 GB of disk space).
 
 ##  Download files
 * [devstack.tgz](https://drive.google.com/open?id=1MZZJuhdvUPH7ZN1xvqR9wASKfFSkJ990)
