@@ -1,7 +1,7 @@
 ## OS
-* ubuntu 16.04
+* Ubuntu 16.04 (Recommended requirement: 2 CPUs, 2 GB of RAM, 10 GB of disk space.)
 
-## pre install 
+## Requirements
 * `sudo apt-get install curl`
 
 ## Install Open Baton
@@ -24,7 +24,7 @@ This is nc from the netcat-openbsd package. An alternative nc is available in th
 14. `sudo reboot`<br/>
 
 
-## parameter of the configure file
+## Parameters of the configure file
 * local of the configure file: /etc/openbaton/openbaton-nfvo.properties
 * nfvo.rabbit.brokerIp: RabbitMQ broker IP
 * nfvo.rabbit.management.port: RabbitMQ broker PORT
@@ -32,23 +32,16 @@ This is nc from the netcat-openbsd package. An alternative nc is available in th
 * nfvo.security.admin.password: password for "admin"
 * nfvo.monitoring.ip: the Zabbix server ip
 
-## start/stop Open Baton
-* to start/stop nfvo and vnfm to start/stop OpenBaton 
- * nfvo
+## Start/Stop Open Baton
+* Start/Stop Open Baton by starting/stopping NFVO and VNFM.
+  * NFVO<br/>
+start: `sudo openbaton-nfvo start`<br/>
+stop: `sudo openbaton-nfvo stop`
+  * VNFM<br/>
+start: `sudo openbaton-vnfm-generic start`<br/>
+stop: `sudo openbaton-vnfm-generic stop`
 
-~~~
-start: sudo openbaton-nfvo start
-stop : sudo openbaton-nfvo stop
-~~~
-
- * vnfm
-
- ~~~
-start: sudo openbaton-vnfm-generic start
-stop : sudo openbaton-vnfm-generic stop
- ~~~
-
-## Login OpenBaton GUI
-* Typing http://url-to-nfvo:8080 or https://url-to-nfvo:8443 into your browser is the following login form
+## Login Open Baton GUI
+* Type http://url-to-nfvo:8080 or https://url-to-nfvo:8443 into your browser and login with your account "admin" and its password.
 
 
