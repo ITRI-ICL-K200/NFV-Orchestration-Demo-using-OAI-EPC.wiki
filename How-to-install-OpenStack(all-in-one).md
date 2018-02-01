@@ -52,6 +52,9 @@
 * Go to Network -> Networks.<br/>
 * delete ipv6-public-subnet.<br/>
 
+## Manage Security Group Rules: default
+* Go to Compute -> Access & Security
+* Click on Add Rules to add ICMP, SSH, All TCP rules.(Ingress and Engress)
 
 ## Configure public network of Openstack
 * Login Openstack dashboard.<br/>
