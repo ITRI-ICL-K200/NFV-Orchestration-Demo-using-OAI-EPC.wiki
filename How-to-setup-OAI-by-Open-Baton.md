@@ -47,32 +47,3 @@ Or use our script files to create Hss and S11:<br/>
 
 5. check OAI VM status(on Open Baton ):
 >Login dashboard and go to Orchestrate NS -> NS Records, then find your NSR.<br/> If the NFVO finished their work the deployed NSR will change to ACTIVE state.
-
-6. Start X310 power and connect your USRP
-
-7. Install eNB (on your pc/X310):<br/>
-Ref: https://hackmd.io/AwNgZmCGDMDGBMBaAnPA7MxAWewBGikeWIiYIIkw1AjACbQZA===#
-
-8. Config eNB (on your pc/X310):
->Config your eNB:
-~~~
-    mme_ip_address      = ( { ipv4       = "mme ipv4";
-                              ipv6       = "mme ipv6";
-                              active     = "yes";
-                              preference = "ipv4";
-                            }
-                          );
-    NETWORK_INTERFACES :
-    {
-        ENB_INTERFACE_NAME_FOR_S1_MME            = "your interface";
-        ENB_IPV4_ADDRESS_FOR_S1_MME              = "your IP/24";
-
-        ENB_INTERFACE_NAME_FOR_S1U               = ""your interface";
-        ENB_IPV4_ADDRESS_FOR_S1U                 = "your IP/24";
-        ENB_PORT_FOR_S1U                         = 2152; # Spec 2152
-    };
-~~~
-9. Reboot your PC:
-10. Start eNB
->sudo niusrprio_pcie start<br/>
->./start_enb.sh
