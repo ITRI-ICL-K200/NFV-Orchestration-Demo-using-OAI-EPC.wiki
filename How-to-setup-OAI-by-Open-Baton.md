@@ -1,5 +1,5 @@
 ## Upload OAI image on VIM
-1. Download image:<br/>https://drive.google.com/open?id=16GBiVH4Zz1fHhmUCMdXgWkWitc0H4wnx
+1. Download image:<br/>[OAI image](https://drive.google.com/open?id=16GBiVH4Zz1fHhmUCMdXgWkWitc0H4wnx)
 2. Upload the image on VIM <br/> Example(openstack): <br/>
 ~~~
 openstack image create --disk-format qcow2 --container-format bare --public --file " the path of the oai image" "your file name" 
