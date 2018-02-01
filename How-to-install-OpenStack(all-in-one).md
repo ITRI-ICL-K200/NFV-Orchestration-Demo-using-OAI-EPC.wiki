@@ -1,5 +1,5 @@
 ## OS
-* ubuntu 14.04 (Recommended requirement: 8 CPUs, 32 GB RAM, 512 GB Disk)
+* Ubuntu 14.04 (Recommended requirement: 8 CPUs, 32 GB RAM, 512 GB Disk)
 
 ##  Download files
 * [devstack.tgz](https://drive.google.com/open?id=1MZZJuhdvUPH7ZN1xvqR9wASKfFSkJ990)
@@ -9,7 +9,7 @@
 * `sudo apt-get install git`
 
 ## Add user: stack
-* unzip devstack.tgz to /home/ (Assume you are in the folder which contains devstack.tgz) <br/>
+* Unzip devstack.tgz to /home/ (Assume you are in the directory which contains devstack.tgz).<br/>
 `sudo tar zxvf devstack.tgz /home/`<br/>
 * `cd /home/devstack/tools/`<br/>
 * `sudo ./create-stack-user.sh`<br/>
@@ -36,31 +36,31 @@
 ## Install OpenStack
 1. `sudo su`<br/>
 2. `su stack`<br/>
-3. unzip stack.tgz to /opt/ (Assume you are in the folder which contains stack.tgz) <br/>
+3. Unzip stack.tgz to /opt/ (Assume you are in the directory which contains stack.tgz).<br/>
 `sudo tar zxvf stack.tgz /opt/`<br/>
 4. `cd /home/devstack`<br/>
 4. `./stack.sh` <br/>
-5. get ERROR: **openstack.__version__ attribute not found** <br/>
+5. Get ERROR: **openstack.\_\_version\_\_ attribute not found**.<br/>
 6. `vi /usr/local/lib/python2.7/dist-packages/openstack/session.py`<br/>
-7. remove **.\_\_version\_\_** from **DEFAULT_USER_AGENT = "openstacksdk/%s" % openstack.\_\_version\_\_**<br/>
+7. Remove **.\_\_version\_\_** from **DEFAULT_USER_AGENT = "openstacksdk/%s" % openstack.\_\_version\_\_**.<br/>
     > DEFAULT_USER_AGENT = "openstacksdk/%s" % openstack
 8. `./unstack.sh`<br/>
 9. `./stack.sh`<br/>
 
 ## Delete ipv6 subnet on public network
-* Login Openstack dashboard<br/>
-* Go to Network -> Networks<br/>
-* delete ipv6-public-subnet<br/>
+* Login Openstack dashboard.<br/>
+* Go to Network -> Networks.<br/>
+* delete ipv6-public-subnet.<br/>
 
 
-## Config public network of Openstack
-* Login Openstack dashboard<br/>
-* Go to Network -> Networks<br/>
-* Click on "public"<br/>
-* Click on Edit Subnet of public-subnet<br/>
-* Click on Subnet Details<br/>
-* Enable DHCP<br/>
-* Type 8.8.8.8 on DNS Name Servers<br/>
+## Configure public network of Openstack
+* Login Openstack dashboard.<br/>
+* Go to Network -> Networks.<br/>
+* Click on "public".<br/>
+* Click on Edit Subnet of public-subnet.<br/>
+* Click on Subnet Details.<br/>
+* Enable DHCP.<br/>
+* Type 8.8.8.8 on DNS Name Servers.<br/>
 
 ## Start Openstack
 * `sudo su`<br/>
@@ -74,7 +74,7 @@
 * `cd /home/devstack`<br/>
 * `./unstack.sh`<br/>
 
-## get OpenStack tokens
+## Get OpenStack tokens
 ~~~
 curl -d '{"auth":{"passwordCredentials":{"username": "__YOUR_USER_NAME__", "password": "__YOUR_PASSWORD__"},"tenantName": "__YUOR_TENANT_NAME__"}}' -H "Content-Type: application/json" http://__YOUR_OPENSTACK_IP_ADRESS__:5000/v2.0/tokens
 ~~~
