@@ -6,7 +6,7 @@ sed -i "s/$ORGHNAME/nano/" /etc/hosts
 sed -i "s/$ORGHNAME/nano/" /etc/hostname
 hostname nano
 ~~~
-2. Download and configure [mme.conf](https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/blob/master/OpenBaton/scripts/mme.conf) file<br/>
+2. Download and configure [mme.conf](https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/blob/master/OpenBaton/scripts/mme.conf)<br/>
 Here we assume that **S1 interface of the mme** is eth0 and ip is 10.101.136.9, **S11 interface of the mme** is eth1 and ip is 10.0.101.10, and **S11 interface of the spgw** is eth1 and ip is 10.0.101.11
 ~~~
 sudo sed -i "s/__MME_S1_C_IP__/10.101.136.9/" mme.conf
