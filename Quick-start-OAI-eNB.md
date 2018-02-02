@@ -1,4 +1,4 @@
-# Configure and start NB
+# Configure and start eNB
 1. Start X310 power and connect to USRP on PC
 2. Start up pc 
 3. Config eNB (on your pc/X310):
