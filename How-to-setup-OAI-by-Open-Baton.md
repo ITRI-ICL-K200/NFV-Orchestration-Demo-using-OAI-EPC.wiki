@@ -77,7 +77,7 @@ ref: https://www.youtube.com/watch?v=cIdCjNSZNrg<br/>
 <br/> If the NFVO finished their work the deployed NSR will change to ACTIVE state.
 
 6. Start your phone:
-    > Put SIM card on your phone, the ISIM and value k of SIM card must be in the [oai_db.sql](https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/blob/master/OpenBaton/scripts/oai_db.sql) on your Hss.
+    > Put a SIM card on your phone, the ISIM and value k of the SIM card must be in the [oai_db.sql](https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/blob/master/OpenBaton/scripts/oai_db.sql) on your Hss.
 <br/>Power on your phone
 <br/>Turn on airplane mode on your phone
 <br/>Turn off Carrier Aggregation on your phone
