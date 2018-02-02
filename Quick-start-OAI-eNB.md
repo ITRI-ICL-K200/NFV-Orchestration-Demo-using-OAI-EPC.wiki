@@ -1,5 +1,13 @@
 # Configure and start eNB
-1. Start X310 power and connect to USRP on PC
+1. Start X310 power and connect to PC
+> **Start X310 power**
+<br/> ![X310 power](https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/blob/master/OpenBaton/clonezilla-guide-pics/X310_power.jpg)
+<br/> **X310 power on** 
+<br/>![X310 power on](https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/blob/master/OpenBaton/clonezilla-guide-pics/X310_power_on.jpg)
+<br/> **Use PCIe to connect to PC** 
+![PCIe](https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/blob/master/OpenBaton/clonezilla-guide-pics/PCIe.jpg)
+![X310 PCIe](https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/blob/master/OpenBaton/clonezilla-guide-pics/X310_PCIe.jpg)
+![connect to PC](https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/blob/master/OpenBaton/clonezilla-guide-pics/X310_connect_with_pc.jpg)
 2. Start up pc 
 3. Config eNB (on your pc/X310):
 <br/>Config your mcord.4.1.10.25.config:
