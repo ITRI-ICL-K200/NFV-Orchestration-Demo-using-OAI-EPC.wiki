@@ -76,7 +76,7 @@ ref: https://www.youtube.com/watch?v=cIdCjNSZNrg<br/>
 <br/> Go to Orchestrate NS -> NS Records, then find your NSR.
 <br/> If the NFVO finished their work the deployed NSR will change to ACTIVE state.
 
-6. Configure Hss and start your phone:
+6. Start your phone:
     > Put SIM card on your phone, the ISIM and value k of SIM card must be in the [oai_db.sql](https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/blob/master/OpenBaton/scripts/oai_db.sql) on your Hss.
 <br/>Power on your phone
 <br/>Turn on airplane mode on your phone
