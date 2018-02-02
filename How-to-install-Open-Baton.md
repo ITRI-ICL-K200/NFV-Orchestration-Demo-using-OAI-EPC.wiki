@@ -23,15 +23,6 @@
 This is nc from the netcat-openbsd package. An alternative nc is available in the netcat-traditional package.
  2. `sudo reboot`
 
-
-## Parameters of the configure file
-* local of the configure file: /etc/openbaton/openbaton-nfvo.properties
-* nfvo.rabbit.brokerIp: RabbitMQ broker IP
-* nfvo.rabbit.management.port: RabbitMQ broker PORT
-* nfvo.delete.all-status: you can remove vm on any status(True/False)
-* nfvo.security.admin.password: password for "admin"
-* nfvo.monitoring.ip: the Zabbix server ip
-
 ## Start/Stop Open Baton
 * Start/Stop Open Baton by starting/stopping NFVO and VNFM.
   * NFVO<br/>
@@ -44,4 +35,11 @@ stop: `sudo openbaton-vnfm-generic stop`
 ## Login Open Baton GUI
 * Type http://url-to-nfvo:8080 or https://url-to-nfvo:8443 into your browser and login with your account "admin" and its password.
 
-
+## Others
+### Parameters of the configure file
+* local of the configure file: /etc/openbaton/openbaton-nfvo.properties
+* nfvo.rabbit.brokerIp: RabbitMQ broker IP
+* nfvo.rabbit.management.port: RabbitMQ broker PORT
+* nfvo.delete.all-status: you can remove vm on any status(True/False)
+* nfvo.security.admin.password: password for "admin"
+* nfvo.monitoring.ip: the Zabbix server ip
