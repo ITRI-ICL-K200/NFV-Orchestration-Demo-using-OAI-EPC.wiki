@@ -72,3 +72,13 @@ ref: https://www.youtube.com/watch?v=cIdCjNSZNrg<br/>
     >Login dashboard, type http://url-to-NFVO:8080 or https://url-to-nfvo:8443 into your browser and login with your account "admin" and its password.
 <br/> Go to Orchestrate NS -> NS Records, then find your NSR.
 <br/> If the NFVO finished their work the deployed NSR will change to ACTIVE state.
+
+6. Configure Hss and start your phone:
+    > [Configure Hss](https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/How-to-configure-and-run-OAI-HSS)
+<br/>Put SIM card on your phone, the ISIM and value k of SIM card must be in the [oai_db.sql](https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/blob/master/OpenBaton/scripts/oai_db.sql) on your Hss.
+<br/>Power on your phone
+<br/>Turn on airplane mode on your phone
+<br/>Turn off Carrier Aggregation on your phone
+7. Configure and start eNB:<br/>[Quick start eNB](https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/Quick-start-OAI-eNB)
+8. Turn off airplane mode on your phone
+9. Now, your phone connect with eNB
