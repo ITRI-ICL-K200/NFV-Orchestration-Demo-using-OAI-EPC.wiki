@@ -55,17 +55,20 @@ EX:<br>Here we assume that, your OpenStack IP is **10.101.136.30**, the username
 <br/> Go to network -> networks and click create network to create Hss and S11 networks.<br/>
 ref: https://www.youtube.com/watch?v=cIdCjNSZNrg<br/>
 
-
+3. Configure your ISIM
+    > In [Configure Hss](https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/How-to-configure-and-run-OAI-HSS), it will teach you how to Setup IMSI on Hss.
+<br/> When you finish setting ISIM, you have to replace our oai_db.sql with yours.
+<br/> Path of oai_db.sql: `./NFV-Orchestration-Demo-using-OAI-EPC/OpenBaton/scripts/oai_db.sql`
+ 
 3. Config your Network Services Descriptor (on Open Baton ): 
      >Type http://url-to-NFVO:8080 or https://url-to-nfvo:8443 into your browser and login with your account "admin" and its password.
 <br/> Go to Catalogue -> NS Descriptors and click on On Board NSD -> Upload JSON.
 <br/>Put your jason on Insert Your Json field
-<br/> You can use the following jason code by changing the values to your needs.<br/> If your OpenStack has S11 and Hss networks, then you dont have to change any values.<br/>
+<br/> You can use the following jason code by changing the values to your needs.<br/> If your OpenStack has S11 and Hss networks, and your ISIM/value k is the same with us, then you don't have to change any values.<br/>
 [OpenBaton NSD](https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/blob/master/OpenBaton/oai_nsd_sample.txt)<br/>
-
-
+ 
 4. Start OAI EPC (on Open Baton ):
-    >Login dashboard, type http://url-to-NFVO:8080 or https://url-to-nfvo:8443 into your browser and login with your account "admin" and its password.
+    > Login dashboard, type http://url-to-NFVO:8080 or https://url-to-nfvo:8443 into your browser and login with your account "admin" and its password.
 <br/>Go to NS Descriptors，then click on Action -> Launch -> Launch
 
 5. check OAI VM status(on Open Baton ):
@@ -74,8 +77,7 @@ ref: https://www.youtube.com/watch?v=cIdCjNSZNrg<br/>
 <br/> If the NFVO finished their work the deployed NSR will change to ACTIVE state.
 
 6. Configure Hss and start your phone:
-    > In [Configure Hss](https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/How-to-configure-and-run-OAI-HSS), it will teach you how to Setup IMSI on Hss.
-<br/>Put SIM card on your phone, the ISIM and value k of SIM card must be in the [oai_db.sql](https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/blob/master/OpenBaton/scripts/oai_db.sql) on your Hss.
+    > Put SIM card on your phone, the ISIM and value k of SIM card must be in the [oai_db.sql](https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/blob/master/OpenBaton/scripts/oai_db.sql) on your Hss.
 <br/>Power on your phone
 <br/>Turn on airplane mode on your phone
 <br/>Turn off Carrier Aggregation on your phone
