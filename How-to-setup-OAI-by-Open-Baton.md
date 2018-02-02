@@ -1,7 +1,9 @@
 ## Upload OAI image on VIM
 1. Download image:<br/>[OAI image](https://drive.google.com/open?id=16GBiVH4Zz1fHhmUCMdXgWkWitc0H4wnx)
 2. Upload the image on VIM <br/> 
-    > Go to Compute -> Images
+    >You can use our script [uploadOaiImg.sh](https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/blob/master/OpenBaton/uploadOaiImg.sh)
+> > EX: `./uploadOaiImg.sh 'your openstack username' 'your openstack IP' 'your openstack IP'`
+Go to Compute -> Images
 <br/> Click on **Create Image**
 <br/> Type **oai_compress** into **Name** field
 <br/> Choose **image type** on **Image Source**
@@ -41,7 +43,7 @@ put above json code on Plain text input (JSON formatted)<br/>
 ref: https://www.youtube.com/watch?v=cIdCjNSZNrg<br/>
 Or use our script files to create Hss and S11:<br/>
 [createOaiNetwork.sh](https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/blob/master/OpenBaton/createOaiNetwork.sh)<br/>
-EX: `./createOaiNetwork.sh 'your openstack username' 'your openstack password' 'your openstack IP'`
+EX:<br/>`./createOaiNetwork.sh 'your openstack username' 'your openstack IP'`
 
 3. Config your Network Services Descriptor (on Open Baton ): <br/> You can use the following jason code by changing the values to your needs.<br/> If your OpenStack has S11 and Hss networks, then you dont have to change any values.<br/>
 [OpenBaton NSD](https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/blob/master/OpenBaton/oai_nsd_sample.txt)<br/>
