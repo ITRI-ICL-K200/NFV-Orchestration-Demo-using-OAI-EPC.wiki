@@ -42,7 +42,7 @@
 4. `cd /home/devstack`<br/>
 4. `./stack.sh` <br/>
 5. Get ERROR: **openstack.\_\_version\_\_ attribute not found**.<br/>
-6. `vi /usr/local/lib/python2.7/dist-packages/openstack/session.py`<br/>
+6. `sudo vi /usr/local/lib/python2.7/dist-packages/openstack/session.py`<br/>
 7. Remove **.\_\_version\_\_** from **DEFAULT_USER_AGENT = "openstacksdk/%s" % openstack.\_\_version\_\_**.<br/>
     > DEFAULT_USER_AGENT = "openstacksdk/%s" % openstack
 8. `./unstack.sh`<br/>
