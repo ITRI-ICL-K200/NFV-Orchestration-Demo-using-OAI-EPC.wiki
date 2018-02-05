@@ -10,7 +10,7 @@
 
 ## Add user: stack
 * Unzip devstack.tgz to /home/ (Assume you are in the directory which contains devstack.tgz).<br/>
-`sudo tar zxvf devstack.tgz /home/`<br/>
+`sudo tar zxvf devstack.tgz -C /home/`<br/>
 * `cd /home/devstack/tools/`<br/>
 * `sudo ./create-stack-user.sh`<br/>
 * Add **stack ALL=(ALL:ALL) ALL** into /etc/sudoers:<br/>
