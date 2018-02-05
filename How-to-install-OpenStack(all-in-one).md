@@ -36,8 +36,9 @@
 ## Install OpenStack
 1. `sudo su`<br/>
 2. `su stack`<br/>
-3. Unzip stack.tgz to /opt/ (Assume you are in the directory which contains stack.tgz).<br/>
-`sudo tar zxvf stack.tgz -C /opt/`<br/>
+3. Unzip stack.tgz to /opt/ (Where stack.tgz was download to <Download-Path>).<br/>
+`cd /opt` <br/>
+`tar zxvf <Download-Path>/stack.tgz`<br/>
 4. `cd /home/devstack`<br/>
 4. `./stack.sh` <br/>
 5. Get ERROR: **openstack.\_\_version\_\_ attribute not found**.<br/>
