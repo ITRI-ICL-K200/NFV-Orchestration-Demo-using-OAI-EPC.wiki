@@ -3,7 +3,7 @@
 ## Upload OAI image on VIM
 1. Download image:<br/>[OAI image](https://drive.google.com/open?id=16GBiVH4Zz1fHhmUCMdXgWkWitc0H4wnx)
 2. Upload the image on VIM <br/> 
-    >You can use our script [uploadOaiImg.sh](https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/blob/master/OpenBaton/uploadOaiImg.sh)
+    >You can use our script [uploadOaiImg.sh](https://raw.githubusercontent.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/master/OpenBaton/uploadOaiImg.sh)
     > > EX: <br>Here we assume that, your OpenStack IP is **10.101.136.30**, the username is **admin**, password is **pass**, and OAI image is oai_compress.img.
 <br>`./NFV-Orchestration-Demo-using-OAI-EPC/OpenBaton/uploadOaiImg.sh -u admin -p pass -s 10.101.136.30 -f oai_compress.img`
 
@@ -17,7 +17,18 @@
 <br/> Choose **QCOW2** on **Format**
 <br/> Enable **public** 
 <br/> Click on Create Image
+
+## Add Security Group Rules on VID
+
+ > You can use our script [addDefaultSecurityGroupRules.py](https://raw.githubusercontent.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/master/OpenBaton/addDefaultSecurityGroupRules.py)
+ > > EX: <br>Here we assume that, your OpenStack IP is **10.101.136.30**, the username is **admin**, password is **pass**.
+<br/> `./NFV-Orchestration-Demo-using-OAI-EPC/OpenBaton/addDefaultSecurityGroupRules.py --user admin --pwd pass --openstack 10.101.136.30 `
  
+ > If you want to upload images through dashboard, the following steps will make it.
+ > > Type http://url-to-openstack into your browser and login with your account "admin" and its password.
+ <br/> Go to Compute -> Access & Security
+ <br/> Click on Add Rules to add ICMP, SSH, All TCP rules.(Ingress and Engress)
+
 ## Start OAI by using Open Baton
 
 1. Register a PoP (on Open Baton ):<br/>
