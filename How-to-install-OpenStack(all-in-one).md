@@ -48,20 +48,13 @@
 8. `./unstack.sh`<br/>
 9. `./stack.sh`<br/>
 
-## Delete ipv6 subnet on public network
+## Delete ipv6 subnet on public network and Configure public network of Openstack
 1. `sudo su - stack`<br/>
 2. `cd /tmp`
 3. `wget https://raw.githubusercontent.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/master/OpenBaton/openstackNetInit.sh`
 4. `sh openstackNetInit.sh`
-## Configure public network of Openstack
-* Type http://url-to-openstack into your browser and login with your account "admin" and its password.<br/>
-* Login Openstack dashboard.<br/>
-* Go to Network -> Networks.<br/>
-* Click on "public".<br/>
-* Click on Edit Subnet of public-subnet.<br/>
-* Click on Subnet Details.<br/>
-* Enable DHCP.<br/>
-* Type 8.8.8.8 on DNS Name Servers.<br/>
+
+
 ## Others
 ### Start Openstack
 * `sudo su`<br/>
