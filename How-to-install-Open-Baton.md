@@ -8,7 +8,7 @@
 * Install Open Baton:<br/>
  1. `sh <(curl -s http://get.openbaton.org/bootstrap) release`
     * Installation steps:
-       1. Choose NFVO version "**5.1.1**" for Ubuntu 16.04.  ( "**latest**" in my case )
+       1. Choose NFVO version "**5.1.1**" for Ubuntu 16.04. 
        2. Set RabbitMQ broker IP, which can be reached by OpenStack. 
        3. Set RabbitMQ broker PORT: **15672**.
        4. Set password for "admin".
