@@ -51,7 +51,7 @@
 ## Delete ipv6 subnet on public network
 1. `sudo su - stack`<br/>
 2. `cd /tmp`
-3. wget https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/blob/master/OpenBaton/openstackNetInit.sh
+3. wget https://raw.githubusercontent.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/master/OpenBaton/openstackNetInit.sh
 4. sh openstackNetInit.sh
 ## Configure public network of Openstack
 * Type http://url-to-openstack into your browser and login with your account "admin" and its password.<br/>
