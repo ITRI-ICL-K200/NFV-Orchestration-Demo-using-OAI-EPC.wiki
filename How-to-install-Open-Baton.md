@@ -14,8 +14,8 @@
        4. Set password for "admin".
        5. Disable MySQL. (Note: you can enable MySQL in this step if you need to use it.)
        7. Enable HTTPS.
-       8. Choose OpenStack VIM Driver Plugin version "**5.1.1**".
-       9. Choose VNFM Generic version "**5.1.2**".
+       8. Choose Yes for "Do you want to install also the OpenStack VIM Dirver Plugin" and choose version "**5.1.1**".
+       9. Choose Yes for installing VNFM Generic (VNFMG) and choose  version "**5.1.2**".
        10. Disable Fault Management System. (Note: you can enable Fault Management System if you need to use it.)
        11. Disable Auto Scaling Engine. (Note: you can enable Auto Scaling Engine if you need to use it.)
        12. Disable Network Slicing Engine. (Note: you can enable Network Slicing Engine if you need to use it.)
