@@ -49,17 +49,10 @@
 9. `./stack.sh`<br/>
 
 ## Delete ipv6 subnet on public network
-* Type http://url-to-openstack into your browser and login with your account "admin" and its password.<br/>
-* Login Openstack dashboard.<br/>
-* Go to Network -> Networks.<br/>
-* delete ipv6-public-subnet.<br/>
-
-## Manage Security Group Rules: default
-* Type http://url-to-openstack into your browser and login with your account "admin" and its password.<br/>
-* Login Openstack dashboard.<br/>
-* Go to Compute -> Access & Security
-* Click on Add Rules to add ICMP, SSH, All TCP rules.(Ingress and Engress)
-
+1. `sudo su - stack`<br/>
+2. `cd /tmp`
+3. wget https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/blob/master/OpenBaton/openstackNetInit.sh
+4. sh openstackNetInit.sh
 ## Configure public network of Openstack
 * Type http://url-to-openstack into your browser and login with your account "admin" and its password.<br/>
 * Login Openstack dashboard.<br/>
