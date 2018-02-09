@@ -7,7 +7,7 @@
 ## Install Open Source Mano
 * Install and start LXD:<br/>
  1. `sudo apt-get update`
-    * If you got error **Problem executing scripts APT::Update::Post-Invoke-Success**.<br/>
+    * If you got error: **Problem executing scripts APT::Update::Post-Invoke-Success**.<br/>
 You have to remove the libappstream3, type following codes on the command line<br/>
 `sudo apt-get remove libappstream3`
  2. `sudo apt-get install -y lxd`
