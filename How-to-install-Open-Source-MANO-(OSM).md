@@ -1,5 +1,5 @@
 ## OS
-* Ubuntu 16.04 <br/>(RECOMMENDED: 8 CPUs, 16 GB RAM, 80GB disk and a single interface with Internet access).
+* Ubuntu 16.04.1 <br/>(RECOMMENDED: 8 CPUs, 16 GB RAM, 80GB disk and a single interface with Internet access).
 
 ## Requirements
 * `sudo apt-get install curl git`
