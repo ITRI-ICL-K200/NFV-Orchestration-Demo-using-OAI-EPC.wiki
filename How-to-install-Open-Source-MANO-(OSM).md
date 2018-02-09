@@ -42,8 +42,9 @@ export OSM_RO_HOSTNAME=`lxc list | awk '($2=="RO"){print $6}'`
 ~~~
  7. Adding VIM (OpenStack) accounts: (e.g. IP address: 10.101.136.41, VIM tenant: "admin", user: "admin", password: "pass")<br/>
 `osm vim-create --name openstack-site --user admin --password pass--auth_url http://10.101.136.41:5000/v2.0 --tenant admin --account_type openstack`
-8. Login OSM dashboard(e.g. your OSM ip is 10.101.136.22):<br/> 
-    * Type **https://10.101.136.22:8443** into your browser.<br/>
+8. Login OSM dashboard(e.g. your OSM ip is 10.101.136.22,and your SO-ub ip is 10.186.80.45):<br/> 
+    * Out of the OSM PC--> Type **https://10.101.136.22:8443** into your browser.<br/>
+In the OSM PC--> Type **https://10.186.80.45:8443** into your browser.<br/>
     * Username is **admin**<br/>
     * Password is **admin**
 9. Add vim (OpenStack) account on OSM dashboard:<br/>
