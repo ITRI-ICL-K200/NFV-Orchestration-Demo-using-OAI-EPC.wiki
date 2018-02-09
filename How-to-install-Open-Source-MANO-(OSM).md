@@ -1,5 +1,5 @@
 ## OS
-* Ubuntu 16.04 (RECOMMENDED: 8 CPUs, 16 GB RAM, 80GB disk and a single interface with Internet access).
+* Ubuntu 16.04 <br/>(RECOMMENDED: 8 CPUs, 16 GB RAM, 80GB disk and a single interface with Internet access).
 
 ## Requirements
 * `sudo apt-get install curl git`
@@ -30,7 +30,7 @@ You have to remove the libappstream3, type following codes on the command line<b
        15. Do you want to NAT the IPv4 traffic?**yes**
        16. Do you want to setup an IPv6 subnet?**no**
 
-* Install and start LXD:<br/>
+* Install and start OSM:<br/>
  1. `wget https://osm-download.etsi.org/ftp/osm-3.0-three/install_osm.sh`
  2. `chmod +x install_osm.sh`
  3. `sudo su`
@@ -77,3 +77,6 @@ You can follow the **Upload OAI image on VIM** steps to upload the cirros 0.3.4 
     * Type any string on INSTANCE NAME*
     * Click on **LAUNCH**
     * Wait for **STATUS** of your **NS** to be **Active**
+## Others
+* Check your LXD containers: `lxc list`
+    * As a result of the installation, three LXD containers are created in the host: RO, VCA, and SO-ub
