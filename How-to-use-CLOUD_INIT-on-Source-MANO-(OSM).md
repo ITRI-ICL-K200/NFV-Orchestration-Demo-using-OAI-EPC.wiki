@@ -40,6 +40,13 @@ bootcmd:
   6. Type the name of your cloud-int file into **CLOUD INIT FILE**(Here we type **test.sh** into the filed)
 * Launch your **NSD**
 <br/>(If you don't know how to lunch your **NSD**, you can learn it on [install OSM](https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/How-to-install-Open-Source-MANO-(OSM)))
+* Check your CLOUD_INIT is working or not
+  1. Login your VMs with your keypair
+<br/>Here we assume that, the keypair is **test.pem**, the default user is **ubuntu** and the ip of the VM is **10.101.136.129**
+<br/>`ssh -i test.pem ubuntu@10.101.136.129`
+  2. Check your **/etc/hosts** on your VM
+<br/>`vi /etc/hosts`
+  3. If **/etc/hosts** contain the string(**test cloud**), then the CLOUD_INIT is working
 * Others
     * Add vim with key pair:<br/>
 Here we assume that, the vim is **OpenStack**, the user is **admin**, the password is **pass**, the ip of OpenStack is **10.101.136.41**, the tenant is **admin**, and the keypair is **testkey** (the keypair must be own by OpenStack).
