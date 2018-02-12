@@ -11,5 +11,5 @@
 [[How to setup OAI by Open Baton]]<br/>
 
 # OpenSourceMANO
-[[How to install Open Source MANO (OSM)]]
+[[How to install Open Source MANO (OSM)]]<br/>
 [[How to use CLOUD_INIT on Source MANO (OSM)]]
