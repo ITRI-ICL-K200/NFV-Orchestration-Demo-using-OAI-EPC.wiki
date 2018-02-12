@@ -99,7 +99,7 @@ bootcmd:
  - echo non-wy yoyoyoyooyoyo >> /etc/hosts
  - [ cloud-init-per, once, mymkfs, mkfs, /dev/vdb ]
 ~~~
-* Add vim with key
+* Add vim with key pair
 ~~~
 osm vim-create --name openstack-site3 --user admin --password pass --auth_url http://10.101.136.41:5000/v2.0 --tenant admin --account_type openstack --config='{sercurity_groups: default, keypair: yolo}'
 ~~~
