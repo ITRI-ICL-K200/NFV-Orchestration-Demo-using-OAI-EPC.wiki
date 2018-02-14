@@ -8,17 +8,17 @@
 !https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/04.png!
 使用 'Tab'鍵將游標移到 'Done'
 !https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/05.png!
-選 “Start Clonezilla"
-!https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/06.png!
-選 “device-device”
-!https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/07.png!
 選 “Beginner"
+!https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/06.png!
+選 “restoredisk”
+!https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/07.png!
+選 “2018-02-06-05-imgENB"
 !https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/08.png!
-選 “disk_to_local_disk"
+選取target硬碟,在這次的示範中是 “sda”
 !https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/09.png!
-選取source硬碟,在這次的示範中是 “sda”
+
 !https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/10.png!
-選取target硬碟,在這次的示範中是 “sdc”
+
 !https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/11.png!
 選 “-sfsck”
 !https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/12.png!
