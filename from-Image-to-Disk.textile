@@ -1,12 +1,10 @@
 1.下載 \\140.96.102.213\k2docshare\OAI_eNodeB_image\2018-02-06-05-imgENB 資料夾到source硬碟
-2.
+2.開始執行Clonezilla，之後選device-image模式如下:
 !https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/01.png!
-此時USB硬碟才會出現在Boot Device Priority如下:
+3.掛載source image:
 !https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/02.png!
-3.	Clonezilla成功開起的畫面如下:
-選 “Clonezilla live(Default settings, VGA 800x600)
+4.顯示目前可用的硬碟有哪些，此時要小心分辨出哪一個是source硬碟
 !https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/03.png!
-選 “正體中文"
 !https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/04.png!
 選 “不要修改鍵盤對應"
 !https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/05.png!
