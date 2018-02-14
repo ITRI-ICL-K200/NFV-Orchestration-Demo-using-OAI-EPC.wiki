@@ -16,13 +16,13 @@
 !https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/08.png!
 選取target硬碟,在這次的示範中是 “sda”
 !https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/09.png!
-
-!https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/10.png!
-
-!https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/11.png!
 選 “-sfsck”
-!https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/12.png!
+!https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/10.png!
 選 “-pa choose”
+!https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/11.png!
+ 
+!https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/12.png!
+ 
 !https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/13.png!
 接下來有關詢問 (y/n)都回答 y
 !https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/14.png!
