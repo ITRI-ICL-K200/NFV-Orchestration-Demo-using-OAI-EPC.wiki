@@ -1,8 +1,8 @@
-1.	使用Clonezilla USB開機前先到BIOS設定開機順序，因BIOS同時偵測到USB硬碟與source 硬碟，default是source硬碟為第一優先，因此須調整USB硬碟為第一優先，此時USB硬碟才會出現在Boot Device Priority
+1.使用Clonezilla USB開機前先到BIOS設定開機順序，因BIOS同時偵測到USB硬碟與source 硬碟，default是source硬碟為第一優先，因此須調整USB硬碟為第一優先，此時USB硬碟才會出現在Boot Device Priority
 !https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/1.png!
 此時USB硬碟才會出現在Boot Device Priority如下:
 !https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/2.png!
-2.	Clonezilla成功開起的畫面如下:
+2.Clonezilla成功開起的畫面如下:
 選 “Clonezilla live(Default settings, VGA 800x600)
 !https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/3.png!
 選 “正體中文"
