@@ -1,2 +1,3 @@
 # 使用Clonezilla複製eNB系統硬碟 
-[[Clonezilla user guide]]<br/>
+[[from Disk to Disk]]<br/>
+[[from image to Disk]]<br/>
