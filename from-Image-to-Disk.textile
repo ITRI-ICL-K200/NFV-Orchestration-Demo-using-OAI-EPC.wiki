@@ -6,7 +6,7 @@
 4.顯示目前可用的硬碟有哪些，此時要小心分辨出哪一個是source硬碟
 !https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/03.png!
 !https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/04.png!
-使用\<Tab>鍵將游標移到 \<Done>
+使用 'Tab'鍵將游標移到 'Done'
 !https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/05.png!
 選 “Start Clonezilla"
 !https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC/wiki/images/cloneOAIeNBfromImage/06.png!
