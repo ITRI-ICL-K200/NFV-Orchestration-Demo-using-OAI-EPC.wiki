@@ -22,7 +22,7 @@
 # - the INSTANCE_ID variable will be set to the current instance id.
 # - you can use 'cloud-init-per' command to help only run once
 bootcmd:
- - echo test cloud >> /etc/hosts
+ - echo "test cloud" >> /etc/hosts
  - [ cloud-init-per, once, mymkfs, mkfs, /dev/vdb ]
 ~~~
 * Upload your cloud-int file
