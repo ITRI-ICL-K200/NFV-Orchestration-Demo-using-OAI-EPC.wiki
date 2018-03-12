@@ -12,5 +12,5 @@
 
 # OpenSourceMANO
 [[How to install Open Source MANO (OSM)]]<br/>
-[[How to use CLOUD_INIT on Open Source MANO (OSM)]]
+[[How to use CLOUD_INIT on Open Source MANO (OSM)]]<br/>
 [[How to use script on Open Source MANO (OSM)]]
