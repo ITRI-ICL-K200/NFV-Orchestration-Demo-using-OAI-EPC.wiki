@@ -14,4 +14,4 @@
 [[How to install Open Source MANO (OSM)]]<br/>
 [[How to use CLOUD_INIT on Open Source MANO (OSM)]]<br/>
 [[How to use script on Open Source MANO (OSM)]]<br/>
-[[How to setup OAI by Open Source MANO (OSM)]]
+[[How to setup OAI EPC by Open Source MANO (OSM)]]
