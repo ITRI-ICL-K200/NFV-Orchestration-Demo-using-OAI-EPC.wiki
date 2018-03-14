@@ -1,0 +1,6 @@
+Setup OAI by Open Source MANO (OSM)
+1. Clone osm files: `git clone https://github.com/ITRI-ICL-K200/NFV-Orchestration-Demo-using-OAI-EPC.git`
+2. Upload HSS_1.0.tar.gz, MME_1.0.tar.gz, SPGW_1.0.tar.gz and OAI_ENV_2.0.tar.gz on your OSM<br/>
+    (**File path: NFV-Orchestration-Demo-using-OAI-EPC/OpenSourceMANO/**)
+3. Wait status of NS to be **Active**
+4. Enjoy your OAI
