@@ -1,0 +1,14 @@
+{| class="wikitable"
+|-
+!  !! Open Baton !! Open Source MANO
+|-
+| Creating network on Openstack || NO || YES
+|-
+| Using EMS || YES || NO
+|-
+| Using Script || YES (BASH) || YES (Python)
+|-
+| Separating NSD and VNFD|| NO || YES 
+|-
+| Using Juju|| YES || YES 
+|}
