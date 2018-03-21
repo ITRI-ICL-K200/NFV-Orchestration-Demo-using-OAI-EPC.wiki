@@ -15,3 +15,6 @@
 [[How to use CLOUD_INIT on Open Source MANO (OSM)]]<br/>
 [[How to use script on Open Source MANO (OSM)]]<br/>
 [[How to setup OAI EPC by Open Source MANO (OSM)]]
+
+#Comparative tables
+[[Open baton VS Open Source Mano]]
